@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hitung Persegi Panjang</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f8fafc;
+            color: #0f172a;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #1e293b;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 80px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #0f172a;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        label {
+            font-weight: 600;
+        }
+
+        input {
+            padding: 10px 15px;
+            border: 2px solid #e2e8f0;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.2s ease;
+        }
+
+        input:focus {
+            border-color: #38bdf8;
+            outline: none;
+        }
+
+        button {
+            background: #38bdf8;
+            color: white;
+            border: none;
+            padding: 12px 0;
+            border-radius: 8px;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background 0.2s ease;
+        }
+
+        button:hover {
+            background: #0284c7;
+        }
+
+        a.btn {
+            display: inline-block;
+            text-decoration: none;
+            background: #0f172a;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 20px;
+            text-align: center;
+        }
+
+        a.btn:hover {
+            background: #1e293b;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 80px;
+            background: #1e293b;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>📐 Hitung Persegi Panjang</h1>
+    </header>
+
+    <div class="container">
+        <h2>Masukkan Nilai</h2>
+
+        <form action="/persegi" method="post">
+            <div>
+                <label for="panjang">Panjang (p):</label>
+                <input type="number" id="panjang" name="panjang" required>
+            </div>
+            <div>
+                <label for="lebar">Lebar (l):</label>
+                <input type="number" id="lebar" name="lebar" required>
+            </div>
+
+            <button type="submit">Hitung</button>
+        </form>
+
+        <a href="/" class="btn">🏠 Kembali ke Beranda</a>
+    </div>
+
+    <footer>
+        <p>© 2025 Demo Project | Akhsan Thufail</p>
+    </footer>
+
+</body>
+</html>

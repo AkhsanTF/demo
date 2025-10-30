@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Hasil Perhitungan Persegi Panjang</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f8fafc;
+            color: #0f172a;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: #1e293b;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 600px;
+            margin: 80px auto;
+            background: white;
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #0f172a;
+            margin-bottom: 25px;
+        }
+
+        .result {
+            background: #f1f5f9;
+            padding: 25px;
+            border-radius: 12px;
+            line-height: 1.8;
+            font-size: 1.1rem;
+        }
+
+        strong {
+            color: #0284c7;
+        }
+
+        a.btn {
+            display: inline-block;
+            text-decoration: none;
+            background: #38bdf8;
+            color: white;
+            padding: 10px 25px;
+            border-radius: 8px;
+            font-weight: bold;
+            margin-top: 20px;
+            text-align: center;
+            transition: background 0.2s ease;
+        }
+
+        a.btn:hover {
+            background: #0284c7;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 80px;
+            background: #1e293b;
+            color: white;
+            padding: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>📏 Hasil Perhitungan Persegi Panjang</h1>
+    </header>
+
+    <div class="container">
+        <h2>Rincian Hasil</h2>
+
+        <div class="result">
+            <p><strong>Panjang:</strong> <span th:text="${panjang}"></span></p>
+            <p><strong>Lebar:</strong> <span th:text="${lebar}"></span></p>
+            <p><strong>Keliling:</strong> <span th:text="${keliling}"></span></p>
+            <p><strong>Luas:</strong> <span th:text="${luas}"></span></p>
+            <p><strong>Jenis:</strong> <span th:text="${jenis}"></span></p>
+        </div>
+
+        <a href="/persegi" class="btn">🔁 Hitung Lagi</a>
+        <a href="/" class="btn" style="background:#0f172a; margin-left:10px;">🏠 Kembali ke Beranda</a>
+    </div>
+
+    <footer>
+        <p>© 2025 Demo Project | Akhsan Thufail</p>
+    </footer>
+
+</body>
+</html>

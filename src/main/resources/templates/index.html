@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beranda | Demo Spring Boot</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f8fafc;
+            margin: 0;
+            padding: 0;
+            color: #0f172a;
+        }
+
+        header {
+            background: #1e293b;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 0;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 60px auto;
+            text-align: center;
+        }
+
+        .menu {
+            margin-top: 15px;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .menu a {
+            display: inline-block;
+            padding: 20px 40px;
+            background: #38bdf8;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 12px;
+            transition: all 0.2s ease-in-out;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .menu a:hover {
+            background: #0284c7;
+            transform: translateY(-3px);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 80px;
+            padding: 15px;
+            background: #1e293b;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌐 Demo Aplikasi Spring Boot</h1>
+        <p>By Akhsan Thufail</p>
+    </header>
+
+    <div class="container">
+        <h2>Pilih Program yang Ingin Dijalankan</h2>
+        <div class="menu">
+            <a href="/hello">👋 Hello Work</a>
+            <a href="/persegi">📐 Persegi Panjang</a>
+            <a href="/items">🧾 CRUD Barang</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2025 Uts Project | Dibuat  oleh Akhsan Thufail</p>
+    </footer>
+
+</body>
+</html>

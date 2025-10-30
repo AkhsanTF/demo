@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="id" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Daftar Barang</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            background-color: #f4f7fc;
+            margin: 0;
+            padding: 40px;
+            color: #333;
+        }
+        h2 {
+            text-align: center;
+            color: #1e3a8a;
+        }
+        a {
+            text-decoration: none;
+            color: white;
+            background-color: #007bff;
+            padding: 8px 12px;
+            border-radius: 6px;
+            font-weight: 500;
+            transition: background 0.3s;
+        }
+        a:hover {
+            background-color: #0056b3;
+        }
+        .add-btn {
+            display: inline-block;
+            margin-bottom: 15px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        th, td {
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+        }
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+        td a {
+            background: #007bff;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 6px;
+            margin: 0 3px;
+            font-size: 14px;
+        }
+        td a.delete {
+            background: #dc3545;
+        }
+        td a.delete:hover {
+            background: #b02a37;
+        }
+    </style>
+</head>
+<body>
+    <h2>Daftar Barang</h2>
+    <a href="/items/add" class="add-btn">+ Tambah Barang</a>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Nama</th>
+            <th>Harga</th>
+            <th>Aksi</th>
+        </tr>
+        <tr th:each="item : ${items}">
+            <td th:text="${item.id}"></td>
+            <td th:text="${item.nama}"></td>
+            <td th:text="${item.harga}"></td>
+            <td>
+                <a th:href="@{'/items/edit/' + ${item.id}}">Edit</a>
+                <a th:href="@{'/items/delete/' + ${item.id}}" class="delete">Hapus</a>
+            </td>
+        </tr>
+    </table>
+</body>
+</html>
